@@ -2,6 +2,7 @@
 [![Gitter](https://badges.gitter.im/Sharkbyteprojects/AWEBService.svg)](https://gitter.im/Sharkbyteprojects/AWEBService?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 ## First Steps:
 - [Build the Parts Together](https://github.com/Sharkbyteprojects/Arduino-Web-Service-Example/wiki#breadboard)
+- Install Software
 - Connect Arduino with Computer
 - [Open `arduino.port.json` and Replace `COM4` with the Port of your Arduino](https://github.com/Sharkbyteprojects/Arduino-Web-Service-Example/wiki/INO) ![](https://user-content.gitter-static.net/d0253a962bbdeba6b255ec43e435d8b2ad2e5a35/68747470733a2f2f66696c65732e6769747465722e696d2f536861726b6279746570726f6a656374732f41574542536572766963652f685162692f7468756d622f484f57544f2e706e67)
 - Compile and Load the File `ArduinoCode.ino` on your Arduino
